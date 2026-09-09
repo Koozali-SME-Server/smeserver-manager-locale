@@ -71,7 +71,7 @@ msgid "hos_HOSTNAME"
 msgstr "Nom d'hôte"
 
 msgid "hos_HOSTNAME_COMMENT_ERROR"
-msgstr "ERREUR : caractères inattendus dans le nom d'hôte \"%1.%2\". Un nom d'hôte ne doit contenir que des lettres, des chiffres, des points, des virgules, des underscores, des traits d'union et doit commencer par une lettre ou un chiffre."
+msgstr "ERREUR : caractères inattendus dans le commentaire \"%1.%2\". Un commentaire ne doit contenir que des lettres, des chiffres, des points, des virgules, des underscores, des traits d'union et doit commencer par une lettre ou un chiffre."
 
 msgid "hos_HOSTNAME_DESCRIPTION"
 msgstr "Le nom d'hôte ne doit contenir que des lettres, chiffres et traits d'union et commencer par une lettre ou un chiffre."
