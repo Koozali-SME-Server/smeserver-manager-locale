@@ -7,10 +7,10 @@ use esmith::Build::Backup qw(:all);
 # functions for manager-locale
 #--------------------------------------------------
 my $mngrdir = '/usr/share/smanager';
-my @languages = qw(___LANGUAGES___); #Editted in by the spec file.
+#my @languages = qw(___LANGUAGES___); #Editted in by the spec file.
 
-foreach $lang (@languages){
-	$event = "smeserver-manager-locale-$lang-update";
+#foreach $lang (@languages){
+	$event = "smeserver-manager-locale-update";
 
 	# Services to restart
 	safe_symlink("restart",
@@ -25,4 +25,4 @@ foreach $lang (@languages){
 
 	event_link('systemd-default', $event, '88');
 	event_link('systemd-reload', $event, '89');
-}
+#}
