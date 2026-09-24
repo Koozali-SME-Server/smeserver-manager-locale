@@ -50,6 +50,7 @@ are no more per-language sub-packages.
 %changelog
 * Thu Sep 24 2026 Brian Read <brianr@koozali.org> 11.0.0-28.sme
 - Sort out dump and tar sizes in hu and pl backup panel translations [SME: 13751]
+- Edit bg and da user accounts paragraph to take out spurious link [SME: 13751]
 
 * Thu Sep 10 2026 Brian Read <brianr@koozali.org> 11.0.0-27.sme
 - Edit creratelinks to take out lang specific code for an update event and replace with one event fpor smeserver-manager-locale  [SME: 13724]

@@ -86,7 +86,7 @@ msgid "usr_FIRSTNAME"
 msgstr "Fornavn"
 
 msgid "usr_FIRSTPAGE_DESC"
-msgstr "  <a class=\"button-like\" href=\"useraccounts?page=0&page_stack=&next=next\">Tilføj brugerkonto</a> \n\n  <p> Du kan ændre, låse, fjerne brugerkonti eller skifte adgangskoden ved at klikke på den aktuelle kommando ud for brugernavnet. </p>\n\n  <p> Hvis brugerkontoen er markeret som låst, betyder det, at brugerens adgangskode skal skiftes. Bemærk venligst at nyoprettede konti automatisk er låst indtil adgangskoden er skiftet. </p>\n\n  "
+msgstr "Du kan ændre, låse, fjerne brugerkonti eller skifte adgangskoden ved at klikke på den aktuelle kommando ud for brugernavnet. </p>\n\n  <p> Hvis brugerkontoen er markeret som låst, betyder det, at brugerens adgangskode skal skiftes. Bemærk venligst at nyoprettede konti automatisk er låst indtil adgangskoden er skiftet. </p>\n\n  "
 
 msgid "usr_FORM_TITLE"
 msgstr "Oprette, ændre eller fjerne brugerkonti"
