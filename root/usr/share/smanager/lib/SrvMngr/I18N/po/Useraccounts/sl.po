@@ -86,7 +86,7 @@ msgid "usr_FIRSTNAME"
 msgstr "Ime"
 
 msgid "usr_FIRSTPAGE_DESC"
-msgstr "  <a class=\"button-like\" href=\"useraccounts?page=0&page_stack=&next=next\">Dodaj uporabnika</a> \n\n  <p> Tu lahko popravis, zaklenes ali odstranis uporabnika in pa resetiras geslo uporabnika s pritiskom na gumb poleg imena uporabnika. </p>\n\n  <p> Ce je uporabnik oznacen kot zaklenjen, pomeni da je potrebno geslo uporabnika resetirati. Prosim, bodi pozoren ker je pri novih uporabnikih racun zaklenjen avtomatsko, dokler se ne vnese geslo. </p>\n\n  "
+msgstr "<p> Tu lahko popravis, zaklenes ali odstranis uporabnika in pa resetiras geslo uporabnika s pritiskom na gumb poleg imena uporabnika. </p>\n\n  <p> Ce je uporabnik oznacen kot zaklenjen, pomeni da je potrebno geslo uporabnika resetirati. Prosim, bodi pozoren ker je pri novih uporabnikih racun zaklenjen avtomatsko, dokler se ne vnese geslo. </p>\n\n  "
 
 msgid "usr_FORM_TITLE"
 msgstr "Ustvari, popravi ali odstrani uporabnika"

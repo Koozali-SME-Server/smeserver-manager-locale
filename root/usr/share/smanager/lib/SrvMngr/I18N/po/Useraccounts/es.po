@@ -86,7 +86,7 @@ msgid "usr_FIRSTNAME"
 msgstr "Nombre"
 
 msgid "usr_FIRSTPAGE_DESC"
-msgstr "  <a class=\"button-like\" href=\"useraccounts?page=0&page_stack=&next=next\">Agregar cuenta de usuario</a> \n\n  <p> Puede modificar, bloquear o eliminar cualquier cuenta o restablecer la contraseña de la cuenta al hacer click en el comando correspondiente junto a ella. </p>\n\n  <p> Si la cuenta está marcada como bloqueada, eso significa que se debe restablecer la contraseña del usuario. Observe que las cuentas creadas recientemente se bloquean automáticamente hasta que se cambia la contraseña. </p>\n\n  "
+msgstr "<p> Puede modificar, bloquear o eliminar cualquier cuenta o restablecer la contraseña de la cuenta al hacer click en el comando correspondiente junto a ella. </p>\n\n  <p> Si la cuenta está marcada como bloqueada, eso significa que se debe restablecer la contraseña del usuario. Observe que las cuentas creadas recientemente se bloquean automáticamente hasta que se cambia la contraseña. </p>\n\n  "
 
 msgid "usr_FORM_TITLE"
 msgstr "Crear, modificar o eliminar cuentas de usuario"

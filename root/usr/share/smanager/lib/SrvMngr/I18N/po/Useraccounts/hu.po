@@ -86,7 +86,7 @@ msgid "usr_FIRSTNAME"
 msgstr "Keresztnév"
 
 msgid "usr_FIRSTPAGE_DESC"
-msgstr "  <a class=\"button-like\" href=\"useraccounts?page=0&page_stack=&next=next\">Felhasználói fiók hozzáadása</a> \n\n  <p> Módosíthat, zárolhat, eltávolíthat bármely fiókot, vagy megváltoztathatja a jelszavakat a fiókok neve mellett található parancsokra való kattintással . </p>\n\n  <p> Ha a fiók zároltra van jelölve, akkor az azt jelenti, hogy a felhasználónak jelszavat kell beállítani. Minden újonnan létrehozott fiók automatikusan zárolva van addig míg új jelszót be nem állítanak neki. </p>\n\n  "
+msgstr "<p> Módosíthat, zárolhat, eltávolíthat bármely fiókot, vagy megváltoztathatja a jelszavakat a fiókok neve mellett található parancsokra való kattintással . </p>\n\n  <p> Ha a fiók zároltra van jelölve, akkor az azt jelenti, hogy a felhasználónak jelszavat kell beállítani. Minden újonnan létrehozott fiók automatikusan zárolva van addig míg új jelszót be nem állítanak neki. </p>\n\n  "
 
 msgid "usr_FORM_TITLE"
 msgstr "Felhasználói fiókok létrehozása, módosítása, vagy eltávolítása"

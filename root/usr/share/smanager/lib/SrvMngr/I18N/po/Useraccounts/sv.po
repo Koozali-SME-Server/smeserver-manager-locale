@@ -86,7 +86,7 @@ msgid "usr_FIRSTNAME"
 msgstr "Förnamn"
 
 msgid "usr_FIRSTPAGE_DESC"
-msgstr "  <a class=\"button-like\" href=\"useraccounts?page=0&page_stack=&next=next\">Lägg till användarkonto</a> \n\n  <p> Du kan ändra, låsa eller radera konto eller återställa kontots lösenord genom att klicka på länken vid sidan om aktuellt konto. </p>\n\n  <p> Om kontot är markerat låst betyder det att användarens lösenord behöver återställas. Observera att nyligen skapade konton automatiskt blir låsta tills lösenordet ändras. </p>\n\n  "
+msgstr "<p> Du kan ändra, låsa eller radera konto eller återställa kontots lösenord genom att klicka på länken vid sidan om aktuellt konto. </p>\n\n  <p> Om kontot är markerat låst betyder det att användarens lösenord behöver återställas. Observera att nyligen skapade konton automatiskt blir låsta tills lösenordet ändras. </p>\n\n  "
 
 msgid "usr_FORM_TITLE"
 msgstr "Skapa, ändra och radera användarkonton"

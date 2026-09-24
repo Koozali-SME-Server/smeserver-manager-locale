@@ -86,7 +86,7 @@ msgid "usr_FIRSTNAME"
 msgstr "Voornaam"
 
 msgid "usr_FIRSTPAGE_DESC"
-msgstr "  <a class=\"button-like\" href=\"useraccounts?page=0&page_stack=&next=next\">Gebruikersaccount toevoegen</a> \n\n  <p>U kan een account wijzigen, vergrendelen of verwijderen of het wachtwoord opnieuw instellen door op de corresponderende opdracht te klikken naast de account. </p>\n\n  <p> Een vergrendelde account betekent dat het wachtwoord van deze account opnieuw moet worden ingesteld. Houd er rekening mee dat nieuw aangemaakte accounts automatisch worden vergrendeld tot het wachtwoord opnieuw is ingesteld. </p>\n\n  "
+msgstr "<p>U kan een account wijzigen, vergrendelen of verwijderen of het wachtwoord opnieuw instellen door op de corresponderende opdracht te klikken naast de account. </p>\n\n  <p> Een vergrendelde account betekent dat het wachtwoord van deze account opnieuw moet worden ingesteld. Houd er rekening mee dat nieuw aangemaakte accounts automatisch worden vergrendeld tot het wachtwoord opnieuw is ingesteld. </p>\n\n  "
 
 msgid "usr_FORM_TITLE"
 msgstr "Gebruikersaccount toevoegen, wijzigen of verwijderen"

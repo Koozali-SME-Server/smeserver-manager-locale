@@ -86,7 +86,7 @@ msgid "usr_FIRSTNAME"
 msgstr "Imię"
 
 msgid "usr_FIRSTPAGE_DESC"
-msgstr "  <a class=\"button-like\" href=\"useraccounts?page=0&page_stack=&next=next\">Add user account</a> \n\n  <p> You can modify, lock or remove any account or reset the account's password by clicking on the corresponding command next to the account. </p>\n\n  <p> If the account is marked as locked, that means that the user's password needs to be reset. Please note that newly created accounts are automatically locked until the password is changed. </p>\n\n  "
+msgstr "<p> You can modify, lock or remove any account or reset the account's password by clicking on the corresponding command next to the account. </p>\n\n  <p> If the account is marked as locked, that means that the user's password needs to be reset. Please note that newly created accounts are automatically locked until the password is changed. </p>\n\n  "
 
 msgid "usr_FORM_TITLE"
 msgstr "(en)Create, modify, or remove user accounts"

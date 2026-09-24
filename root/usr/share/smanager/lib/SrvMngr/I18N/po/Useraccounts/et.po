@@ -86,7 +86,7 @@ msgid "usr_FIRSTNAME"
 msgstr "Eesnimi"
 
 msgid "usr_FIRSTPAGE_DESC"
-msgstr "  <a class=\"button-like\" href=\"useraccounts?page=0&page_stack=&next=next\">Lisa kasutajakonto</a> \n\n  <p> Kasutajakontosid saad muuta, lukustada ja kustutada kui klikid kasutajakonto taga olevaid linke. </p>\n\n  <p> Kui konto tga on kirjas et \"Konto on lukus\" siis avamiseks tuleb talle uus parool luua. Pane tähele, et uue kasutajakonto loomisel on ta automaatselt lukus, kuni talle parool luuakse. </p>\n\n  "
+msgstr "<p> Kasutajakontosid saad muuta, lukustada ja kustutada kui klikid kasutajakonto taga olevaid linke. </p>\n\n  <p> Kui konto tga on kirjas et \"Konto on lukus\" siis avamiseks tuleb talle uus parool luua. Pane tähele, et uue kasutajakonto loomisel on ta automaatselt lukus, kuni talle parool luuakse. </p>\n\n  "
 
 msgid "usr_FORM_TITLE"
 msgstr "Lisa, muuda või eemalda kasutajakontosid"

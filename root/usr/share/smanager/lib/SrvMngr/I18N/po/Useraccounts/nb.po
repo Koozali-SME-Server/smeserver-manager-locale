@@ -86,7 +86,7 @@ msgid "usr_FIRSTNAME"
 msgstr "fornavn"
 
 msgid "usr_FIRSTPAGE_DESC"
-msgstr "  <a class=\"button-like\" href=\"useraccounts?page=0&page_stack=&next=next\">Legg til brukerkonto</a> \n\n  <p> Du kan endre, låse eller fjerne kontoer eller nullstille kontoens passord ved å klikke på tilhørende kommando ved siden av kontoen. </p>\n\n  <p> Hvis kontoen er markert som låst, betyr det at brukerens passord må nullstilles. Merk at nyopprettede kontoer automatisk er låst inntil passordet endres. </p>\n\n  "
+msgstr "<p> Du kan endre, låse eller fjerne kontoer eller nullstille kontoens passord ved å klikke på tilhørende kommando ved siden av kontoen. </p>\n\n  <p> Hvis kontoen er markert som låst, betyr det at brukerens passord må nullstilles. Merk at nyopprettede kontoer automatisk er låst inntil passordet endres. </p>\n\n  "
 
 msgid "usr_FORM_TITLE"
 msgstr "Opprett, endre, eller fjerne brukerkontoer"

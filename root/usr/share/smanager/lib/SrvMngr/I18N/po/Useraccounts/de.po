@@ -86,7 +86,7 @@ msgid "usr_FIRSTNAME"
 msgstr "Vorname"
 
 msgid "usr_FIRSTPAGE_DESC"
-msgstr "  <a class=\"button-like\" href=\"useraccounts?page=0&page_stack=&next=next\">Benutzerkonto anlegen</a> \n\n  <p> Sie können jedes Konto ändern, sperren, löschen oder das Kennwort zurücksetzen, indem Sie unter Aktion den entsprechenden Link anklicken. </p>\n\n  <p> Wenn das Konto als gesperrt markiert ist, muss das Kennwort des Benutzers zurückgesetzt werden. Bitte beachten Sie, dass neu angelegte Konten automatisch gesperrt sind, bis das Kennwort geändert wird. </p>\n\n  "
+msgstr "Benutzerkonto anlegen</a> \n\n  <p> Sie können jedes Konto ändern, sperren, löschen oder das Kennwort zurücksetzen, indem Sie unter Aktion den entsprechenden Link anklicken. </p>\n\n  <p> Wenn das Konto als gesperrt markiert ist, muss das Kennwort des Benutzers zurückgesetzt werden. Bitte beachten Sie, dass neu angelegte Konten automatisch gesperrt sind, bis das Kennwort geändert wird. </p>\n\n  "
 
 msgid "usr_FORM_TITLE"
 msgstr "Anlegen, Ändern, Sperren oder Löschen von Benutzerkonten"

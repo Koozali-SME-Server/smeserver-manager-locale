@@ -86,7 +86,7 @@ msgid "usr_FIRSTNAME"
 msgstr "名字"
 
 msgid "usr_FIRSTPAGE_DESC"
-msgstr "  <a class=\"button-like\" href=\"useraccounts?page=0&page_stack=&next=next\">增加用户账号</a> \n\n  <p> 您可以修改、锁定或者移除任何账号，或者通过点击账号边上的相应命令来重置账号密码。 </p>\n\n  <p> 如果账号标记为被锁，就意味着该需要重置该用户的密码。请注意，新建账号会自动锁定，直至其密码变更。 </p>\n\n  "
+msgstr "<p> 您可以修改、锁定或者移除任何账号，或者通过点击账号边上的相应命令来重置账号密码。 </p>\n\n  <p> 如果账号标记为被锁，就意味着该需要重置该用户的密码。请注意，新建账号会自动锁定，直至其密码变更。 </p>\n\n  "
 
 msgid "usr_FORM_TITLE"
 msgstr "创建、修改或者移除用户账号"
