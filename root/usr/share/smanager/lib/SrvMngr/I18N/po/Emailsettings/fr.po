@@ -94,6 +94,9 @@ msgstr "Vous pouvez activer ou désactiver l'accès à la messagerie par interfa
 msgid "mai_E-Mail"
 msgstr "Courriel"
 
+msgid "E-mail"
+msgstr "Courriel"
+
 msgid "mai_ENABLED_SECURE_ONLY"
 msgstr "Autoriser HTTPS (accès sécurisé uniquement)"
 
@@ -323,8 +326,6 @@ msgid "mai_VERYLOW"
 msgstr "Très bas"
 
 # --- obsolete: no longer present in the English source ---
-#~ msgid "E-mail"
-#~ msgstr "Messagerie électronique"
 #~ msgid "mai_ALLOW_PRIVATE"
 #~ msgstr "Autoriser accès privé"
 #~ msgid "mai_AUTO"

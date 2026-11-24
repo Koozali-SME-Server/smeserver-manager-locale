@@ -1,5 +1,5 @@
 # ORPHANED (no longer in emailsettings_en.lex; kept for reference, commented out by lex-to-po.pl): 'mai_FORM_TITLE' => 'Configuration de la messagerie électronique',
-# ORPHANED (no longer in emailsettings_en.lex; kept for reference, commented out by lex-to-po.pl): 'E-mail' => 'Messagerie électronique',
+'E-mail' => 'Courriel',
 # ORPHANED (no longer in emailsettings_en.lex; kept for reference, commented out by lex-to-po.pl): 'mai_SUCCESS' => 'Les nouveaux paramètres de messagerie électronique ont été enregistrés.',
 'mai_NEVER' => 'Jamais',
 'mai_EVERY5MIN' => 'Toutes les 5 minutes',

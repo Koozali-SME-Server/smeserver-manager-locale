@@ -2,7 +2,7 @@ Summary: SME Server Manager localisation module (manager 2)
 %define name smeserver-manager-locale
 Name: %{name}
 %define version 11.0.0
-%define release 28
+%define release 29
 %define package_locales en bg da de el es et fr he hu id it ja nb nl pl pt pt_BR ro ru sl sv th tr zh_CN zh_TW
 Version: %{version}
 Release: %{release}%{?dist}
@@ -48,6 +48,11 @@ All supported languages are installed by this single package - there
 are no more per-language sub-packages.
 
 %changelog
+* Tue Nov 24 2026 Brian Read <brianr@koozali.org> 11.0.0-29.sme
+- Revive French translation for the Email settings menu entry (E-mail -> Courriel)
+  so the menu shows a translated "Courriel" instead of the "(en) E-Mail" fallback
+  [SME: 13720]
+
 * Thu Sep 24 2026 Brian Read <brianr@koozali.org> 11.0.0-28.sme
 - Sort out dump and tar sizes in hu and pl backup panel translations [SME: 13751]
 - Edit bg and da user accounts paragraph to take out spurious link [SME: 13751]
