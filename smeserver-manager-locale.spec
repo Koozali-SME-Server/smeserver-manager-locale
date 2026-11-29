@@ -2,7 +2,7 @@ Summary: SME Server Manager localisation module (manager 2)
 %define name smeserver-manager-locale
 Name: %{name}
 %define version 11.0.0
-%define release 29
+%define release 30
 %define package_locales en bg da de el es et fr he hu id it ja nb nl pl pt pt_BR ro ru sl sv th tr zh_CN zh_TW
 Version: %{version}
 Release: %{release}%{?dist}
@@ -48,6 +48,11 @@ All supported languages are installed by this single package - there
 are no more per-language sub-packages.
 
 %changelog
+* Sat Nov 28 2026 Brian Read <brianr@koozali.org> 11.0.0-30.sme
+- Remove compile .mo files code in spec - done in mock config/makefile now [SME: 13850]
+- Add back in .po files [SME: 13850]
+- Remove .lex files [SME: 13850]
+
 * Tue Nov 24 2026 Brian Read <brianr@koozali.org> 11.0.0-29.sme
 - Revive French translation for the Email settings menu entry (E-mail -> Courriel)
   so the menu shows a translated "Courriel" instead of the "(en) E-Mail" fallback
@@ -168,41 +173,12 @@ are no more per-language sub-packages.
 # Pass the lanuage list to createlinks.
 sed -i 's/___LANGUAGES___/%{package_locales}/' createlinks
 perl createlinks
-# And compile the po files for easy interpretation by I18N in server manager
-for potfile in root/usr/share/smanager/lib/SrvMngr/I18N/po/*/*.pot;
-do
-    #echo "potfile:"$potfile
-    moddir=$(dirname "$potfile")
-    module=$(basename "$potfile" .pot)
-	moduleLC=$(echo "$module" | tr 'A-Z' 'a-z')
-    #echo "moddir:"$moddir" module:"$module" moduleLC:"$moduleLC
-    for pofile in $moddir/*.po; do
-        [ -e "$pofile" ] || continue
-        echo "pofile:"${pofile}
-        lang=$(basename "$pofile" .po)
-        #echo "lang:"$lang
-        install -d "${moddir}/${lang}/LC_MESSAGES"
-        #mkdir -p "${moddir}/${lang}/LC_MESSAGES"
-        msgfmt --check -o "${moddir}/${lang}/LC_MESSAGES/${moduleLC}.mo" "$pofile"
-        echo "module:"$(find "${moddir}/${lang}" -name '*.mo')
-    done
-done
-
-#for potfile in root/usr/share/smanager/lib/SrvMngr/I18N/po/*/*.pot;
-#do
-#    moddir=$(dirname "$potfile")
-#    module=$(basename "$potfile" .pot | tr 'A-Z' 'a-z')
-#    for pofile in "$moddir"/*.po; do
-#        [ -e "$pofile" ] || continue
-#        lang=$(basename "$pofile".po)
-#        install -d "root/usr/share/smanager/lib/SrvMngr/I18N/po/${lang}/LC_MESSAGES"
-#        msgfmt --check -o "root/usr/share/smanager/lib/SrvMngr/I18N/po/${lang}/LC_MESSAGES/${module}.mo" "$pofile"
-#    done
-#done
 
 %install
 rm -rf $RPM_BUILD_ROOT
-(cd root ; find . -not -name "*.po" -not -name "*.pot" -not -name "*.pm" -depth -print | cpio -dump $RPM_BUILD_ROOT)
+#Leave the po files in place
+#(cd root ; find . -not -name "*.po" -not -name "*.pot" -not -name "*.pm" -depth -print | cpio -dump $RPM_BUILD_ROOT)
+(cd root ; find . -not -name *.lex -not -name "*.pm" -depth -print | cpio -dump $RPM_BUILD_ROOT)
 
 echo "%defattr(-,root,root)" > %{name}-%{version}-%{release}-filelist
 /sbin/e-smith/genfilelist $RPM_BUILD_ROOT \
