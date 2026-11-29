@@ -160,16 +160,12 @@ are no more per-language sub-packages.
 * Sat Jun 05 2021 Michel Begue <mab974@gmail.com> 0.1.0-1.sme
 - Initial development, extraction from smeserver-manager
 
-
 %prep
+
 %setup
 
 %build
-#LEXICONS=$(find root/usr/share/smanager/lib/SrvMngr/I18N/modules/*/*.lex -type f)
-#for file in $LEXICONS
-#do
-#    /sbin/e-smith/validate-lexicon-sm2 $file
-#done
+
 # Pass the lanuage list to createlinks.
 sed -i 's/___LANGUAGES___/%{package_locales}/' createlinks
 perl createlinks
