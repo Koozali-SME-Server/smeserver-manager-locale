@@ -119,13 +119,19 @@ msgid "mai_EVERYHOUR"
 msgstr "Every hour"
 
 msgid "mai_Enabled_for_local_access_only"
-msgstr "Enabled for local access only"
+msgstr "Enabled for local access only (SSL and clear)"
+
+msgid "mai_Enabled_for_local_SSL_only"
+msgstr "Enabled for local access only (SSL)"
 
 msgid "mai_Enabled_for_local_and_public_access"
 msgstr "Enabled for local and public access"
 
 msgid "mai_Enabled_for_public_SSL_only"
-msgstr "Enabled for public SSL only"
+msgstr "Enabled for local and public (SSL)"
+
+msgid "mai_Enabled_for_public_SSL_and_local_access"
+msgstr "Enabled for public (SSL) and local (SSL and clear)"
 
 msgid "mai_FIL_panel_action_was_successful"
 msgstr "Email filtering settings saved sucessfully"

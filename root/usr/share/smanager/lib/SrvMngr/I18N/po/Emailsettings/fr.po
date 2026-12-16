@@ -122,13 +122,19 @@ msgid "mai_EVERYHOUR"
 msgstr "Toutes les heures"
 
 msgid "mai_Enabled_for_local_access_only"
-msgstr "(en) Enabled for local access only"
+msgstr "Activé en local seulement (SSL et clair)"
+
+msgid "mai_Enabled_for_local_SSL_only"
+msgstr "Activé en local seulement (SSL)"
 
 msgid "mai_Enabled_for_local_and_public_access"
-msgstr "(en) Enabled for local and public access"
+msgstr "Activé en local et public"
 
 msgid "mai_Enabled_for_public_SSL_only"
-msgstr "(en) Enabled for public SSL only"
+msgstr "Activé en local et public (SSL)"
+
+msgid "mai_Enabled_for_public_SSL_and_local_access"
+msgstr "Activé en public (SSL) et local (SSL et clair)"
 
 msgid "mai_FIL_panel_action_was_successful"
 msgstr "Paramètres de filtrage des e-mails enregistrés avec succès"
