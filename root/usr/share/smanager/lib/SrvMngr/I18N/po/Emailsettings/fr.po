@@ -360,3 +360,7 @@ msgstr "Très bas"
 #~ msgstr "Les nouveaux paramètres de messagerie électronique ont été enregistrés."
 #~ msgid "mai_UNACCEPTABLE_CHARS"
 #~ msgstr "Ce champ doit contenir une adresse de courriel valide composée du caractère @ et d'un nom de domaine."
+
+msgid "mai_data"
+msgstr "(en)mai_data"
+

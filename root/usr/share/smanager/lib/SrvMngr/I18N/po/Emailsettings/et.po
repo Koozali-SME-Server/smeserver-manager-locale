@@ -351,3 +351,15 @@ msgstr "Väga madal"
 #~ msgstr "Uued e-posti seadistused salvestatud."
 #~ msgid "mai_UNACCEPTABLE_CHARS"
 #~ msgstr "Sellel väljal on nõutud e-maili aadress, mis sisaldab @ märki ja domeeni nime."
+
+msgid "mai_Enabled_for_local_SSL_only"
+msgstr "(en)Enabled for local access only (SSL)"
+
+
+msgid "mai_Enabled_for_public_SSL_and_local_access"
+msgstr "(en)Enabled for public (SSL) and local (SSL and clear)"
+
+
+msgid "mai_data"
+msgstr "(en)mai_data"
+

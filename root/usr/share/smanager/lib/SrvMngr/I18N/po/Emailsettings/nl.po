@@ -353,3 +353,15 @@ msgstr "Erg laag"
 #~ msgstr "De e-mail instellingen zijn gewijzigd."
 #~ msgid "mai_UNACCEPTABLE_CHARS"
 #~ msgstr "Dit veld vereist een geldig e-mail adres welke een @ teken en een domeinnaam moet bevatten."
+
+msgid "mai_Enabled_for_local_SSL_only"
+msgstr "(en)Enabled for local access only (SSL)"
+
+
+msgid "mai_Enabled_for_public_SSL_and_local_access"
+msgstr "(en)Enabled for public (SSL) and local (SSL and clear)"
+
+
+msgid "mai_data"
+msgstr "(en)mai_data"
+

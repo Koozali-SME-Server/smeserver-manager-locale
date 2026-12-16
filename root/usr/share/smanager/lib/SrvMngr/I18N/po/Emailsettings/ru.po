@@ -351,3 +351,15 @@ msgstr "Очень низкая"
 #~ msgstr "Новые настройки почты были сохранены."
 #~ msgid "mai_UNACCEPTABLE_CHARS"
 #~ msgstr "Это поле требует ввода действительного адреса электронной почты, который должен включать символ @ и доменное имя."
+
+msgid "mai_Enabled_for_local_SSL_only"
+msgstr "(en)Enabled for local access only (SSL)"
+
+
+msgid "mai_Enabled_for_public_SSL_and_local_access"
+msgstr "(en)Enabled for public (SSL) and local (SSL and clear)"
+
+
+msgid "mai_data"
+msgstr "(en)mai_data"
+

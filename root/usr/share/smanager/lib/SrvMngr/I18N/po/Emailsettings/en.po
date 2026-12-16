@@ -327,3 +327,7 @@ msgstr "Very high"
 
 msgid "mai_VERYLOW"
 msgstr "Very low"
+
+msgid "mai_data"
+msgstr "mai_data"
+

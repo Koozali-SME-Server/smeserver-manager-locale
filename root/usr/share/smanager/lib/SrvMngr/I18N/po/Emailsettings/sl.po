@@ -351,3 +351,15 @@ msgstr "Zelo nizka"
 #~ msgstr "Nove e-mail nastavitve so bile shanjene."
 #~ msgid "mai_UNACCEPTABLE_CHARS"
 #~ msgstr "To polje lahko vsebuje samo crke, stevilke, pike, pomisljaje in podpicja, ter se zacnejo s crko."
+
+msgid "mai_Enabled_for_local_SSL_only"
+msgstr "(en)Enabled for local access only (SSL)"
+
+
+msgid "mai_Enabled_for_public_SSL_and_local_access"
+msgstr "(en)Enabled for public (SSL) and local (SSL and clear)"
+
+
+msgid "mai_data"
+msgstr "(en)mai_data"
+

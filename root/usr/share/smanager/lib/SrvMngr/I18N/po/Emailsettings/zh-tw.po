@@ -351,3 +351,15 @@ msgstr "非常低"
 #~ msgstr "新電郵設定已被儲存。"
 #~ msgid "mai_UNACCEPTABLE_CHARS"
 #~ msgstr "此區塊要求一個有效的電郵位址，其需包含符號@和一個網域名稱。"
+
+msgid "mai_Enabled_for_local_SSL_only"
+msgstr "(en)Enabled for local access only (SSL)"
+
+
+msgid "mai_Enabled_for_public_SSL_and_local_access"
+msgstr "(en)Enabled for public (SSL) and local (SSL and clear)"
+
+
+msgid "mai_data"
+msgstr "(en)mai_data"
+

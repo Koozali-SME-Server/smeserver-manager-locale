@@ -351,3 +351,15 @@ msgstr "Veldig lav"
 #~ msgstr "De nye e-post innstillingene er lagret."
 #~ msgid "mai_UNACCEPTABLE_CHARS"
 #~ msgstr "Feltet krever en gyldig e-post adresse som må inneholde @symboldet, og et domenenavn."
+
+msgid "mai_Enabled_for_local_SSL_only"
+msgstr "(en)Enabled for local access only (SSL)"
+
+
+msgid "mai_Enabled_for_public_SSL_and_local_access"
+msgstr "(en)Enabled for public (SSL) and local (SSL and clear)"
+
+
+msgid "mai_data"
+msgstr "(en)mai_data"
+

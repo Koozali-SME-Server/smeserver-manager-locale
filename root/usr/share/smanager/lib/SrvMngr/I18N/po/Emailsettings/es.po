@@ -353,3 +353,15 @@ msgstr "Muy bajo"
 #~ msgstr "La nueva configuración de e-mail ha sido guardada."
 #~ msgid "mai_UNACCEPTABLE_CHARS"
 #~ msgstr "Este campo requiere una dirección de e-mail válido, el cual debe incluir el símbolo @ y un nombre de dominio."
+
+msgid "mai_Enabled_for_local_SSL_only"
+msgstr "(en)Enabled for local access only (SSL)"
+
+
+msgid "mai_Enabled_for_public_SSL_and_local_access"
+msgstr "(en)Enabled for public (SSL) and local (SSL and clear)"
+
+
+msgid "mai_data"
+msgstr "(en)mai_data"
+
