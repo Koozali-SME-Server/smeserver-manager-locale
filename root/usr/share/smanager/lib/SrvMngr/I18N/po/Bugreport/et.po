@@ -35,7 +35,8 @@ msgid "bugr_DO_NOT_PANIC"
 msgstr "Ära paanitse!"
 
 msgid "bugr_Download this report"
-msgstr "(en)Download this report !"
+msgstr "(en)Download this report"
+
 
 msgid "bugr_FOLLOWING_REPORT_MIGHT_HELP"
 msgstr "(en)It will also help if you provide some vital information on the configuration of your SME-server in your bug report. By clicking on the \"Create configuration report\" button below, you can create and download a text file containing this information. Please attach this file to your bug report as well."

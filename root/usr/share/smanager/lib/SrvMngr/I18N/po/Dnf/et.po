@@ -74,7 +74,8 @@ msgid "yum_DESC_YUM_DELTARPMPROCESS"
 msgstr "(en)A deltarpm contains the difference between an old and a new version of a rpm, which can save bandwith. The drawback is that update operations consume considerably more CPU cycles"
 
 msgid "yum_DESC_YUM_PACKAGEFUNCTIONS"
-msgstr "(en)The software installer can manage groups of related package or individual packages. By default, only groups of packages are presented. If you wish to manage individual packages, enable this option. This should only be done by experienced administrators."
+msgstr "(en)The software installer can manage groups of \n related package or individual packages. By \n default, only groups of packages are presented.\n If you wish to manage individual packages\\, \n enable this option. This should only be done \n by experienced administrators."
+
 
 msgid "yum_DeltaRpmProcess"
 msgstr "(en) Deltarpmprocess"

@@ -53,7 +53,8 @@ msgid "log_MATCH_HEADER"
 msgstr "Wyświetlanie wierszy pasujących do: „%1”."
 
 msgid "log_MATCH_PATTERN_DESC"
-msgstr "(en)You may also optionally specify a highlight pattern to mark in bold any lines from the log file which match the highlight pattern. The highlight pattern is applied to any lines which have already matched the filter pattern. Note that this option is not used if you download the logfile."
+msgstr "(en)You may also optionally specify a highlight pattern to be highlighted in the log file. The\nhighlight pattern is applied to any lines which have already\nmatched the filter pattern. Note that this option is not used if\nyou download the logfile."
+
 
 msgid "log_MATCH_PATTERN_LABEL"
 msgstr "Wzorzec podświetlenia (opcjonalnie)"

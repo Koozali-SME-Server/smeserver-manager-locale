@@ -50,7 +50,8 @@ msgid "mai_DESC_MODE"
 msgstr "Der E-Mail Empfangsmodus kann auf Standard (für kontinuierliche Internetverbindung), ETRN (empfohlen für Einwahlverbindungen) oder Multidrop (für Einwahlverbindungen wenn ETRN von Ihrem Internet Provider nicht unterstützt wird) eingestellt werden. Beachten Sie, dass der Multidrop Mode nur zur Verfügung steht, wenn Ihr Server im Modus Privater Server und Gateway läuft."
 
 msgid "mai_DESC_PEERPORT"
-msgstr "(en)Usually 25, 587 or 467. If empty will assume 25."
+msgstr "(en)Usually 25, 587 or 465. If empty will assume 25."
+
 
 msgid "mai_DESC_POP_ACCESS_CONTROL"
 msgstr "Sie können den Zugang zu Ihrem POP3-Server einstellen. Die Einstellung 'Zugang nur von lokalen Netzwerken' erlaubt den POP3-Zugang nur über lokales Netzwerk(e). Die POP3S-Einstellung ermöglicht verschlüsselten externen Zugriff auf Ihren POP3-Server. Wir empfehlen die Einstellung 'Zugang nur von lokalen Netzwerken' nur in begründeten Fällen zu ändern."
@@ -119,13 +120,15 @@ msgid "mai_EVERYHOUR"
 msgstr "Jede Stunde"
 
 msgid "mai_Enabled_for_local_access_only"
-msgstr "(en) Enabled for local access only"
+msgstr "(en)Enabled for local access only (SSL and clear)"
+
 
 msgid "mai_Enabled_for_local_and_public_access"
 msgstr "(en) Enabled for local and public access"
 
 msgid "mai_Enabled_for_public_SSL_only"
-msgstr "(en) Enabled for public SSL only"
+msgstr "(en)Enabled for local and public (SSL)"
+
 
 msgid "mai_FIL_panel_action_was_successful"
 msgstr "E-Mail-Filtereinstellungen erfolgreich gespeichert"
@@ -357,11 +360,8 @@ msgstr "Sehr niedrig"
 msgid "mai_Enabled_for_local_SSL_only"
 msgstr "(en)Enabled for local access only (SSL)"
 
-
 msgid "mai_Enabled_for_public_SSL_and_local_access"
 msgstr "(en)Enabled for public (SSL) and local (SSL and clear)"
 
-
 msgid "mai_data"
 msgstr "(en)mai_data"
-

@@ -32,7 +32,8 @@ msgid "bac_ANOTHER_RESTORE_IN_PROGRESS"
 msgstr "Inny proces przywracania w toku. Spróbuj ponownie później."
 
 msgid "bac_BACKUPS_RUN_AT"
-msgstr "(en)Regular tape backups will run at:"
+msgstr "(en)Regular tape backups will run at: "
+
 
 msgid "bac_BACKUP_CHOICE"
 msgstr "Wybór plików do wyświetlenia"
@@ -62,7 +63,8 @@ msgid "bac_CHECK_INTEGRITY_WARNING"
 msgstr "(en)Warning : For large backups, checking integrity may be a long task and should be made with daily workstation backup disabled."
 
 msgid "bac_CHECK_TO_VERIFY_FULL_RESTORE"
-msgstr "(en)Check here to test integrity of all backups needed for a full restore with the selected backup"
+msgstr "(en)Check here to test integrity of all backups needed for a full restore with the selected backup "
+
 
 msgid "bac_COMPRESSION_LEVEL"
 msgstr "Backup compression level ~[0-9~]"
@@ -284,7 +286,8 @@ msgid "bac_NO_BACKUPS_TO_RESTORE"
 msgstr "(en)There is no backup set on configured workstation shared folder. Verify your configuration settings."
 
 msgid "bac_NO_UID_FOR_NAME"
-msgstr "(en)Could not get uid for user named:"
+msgstr "(en)Could not get uid for user named: "
+
 
 msgid "bac_NUMBER_OF_FILES_IN_SET"
 msgstr "Codzienne kopie zapasowe w każdym zestawie"
@@ -317,7 +320,8 @@ msgid "bac_REFRESH_THIS_DISPLAY"
 msgstr "Odśwież ekran."
 
 msgid "bac_REMINDER_MESSAGE_AT"
-msgstr "(en)Reminder messages will be sent at:"
+msgstr "(en)Reminder messages will be sent at: "
+
 
 msgid "bac_RESTORE_CANNOT_PROCEED"
 msgstr "Nie można kontynuować przywracania konfiguracji serwera"
@@ -332,13 +336,15 @@ msgid "bac_RESTORE_CONF_FROM_TAPE"
 msgstr "(en)Restore server configuration from tape backup"
 
 msgid "bac_RESTORE_CONF_FROM_TAPE_DESC"
-msgstr "(en)<p>This process will restore the configuration and user data files from a server tape backup. <b>The restore should be performed on a freshly installed server</b>.</p>\n\n  <p>Ensure that you have loaded the desired backup tape into the tape drive before proceeding.</p>\n\n  <p>After the restore completes you must reboot the server.</p>"
+msgstr "(en)<P>This process will restore the configuration and user data files from a\n server tape backup. <B>The restore should be performed on a freshly installed server</B>.</P>\n <P>Ensure that you have loaded the desired backup tape into the tape drive\n before proceeding.</P>\n <P>After the restore completes you must reboot the server.</P>"
+
 
 msgid "bac_RESTORE_CONF_FROM_WORKSTN"
 msgstr "(en)Restore server configuration from workstation backup"
 
 msgid "bac_RESTORE_CONF_FROM_WORKSTN_DESC"
-msgstr "(en)<p>This process will restore the configuration and user data files from a Server workstation backup. <b>The restore should be performed on a freshly installed Server</b>.</p>\n\n  <p>Ensure that choose the right backup to restore below before proceeding.</p>\n\n  <p>After the restore completes you must reboot the server.</p>\n\n  Backup will be restored from :"
+msgstr "(en)<p>This process will restore the configuration and user data files from a\nServer workstation backup. <b>The restore\nshould be performed on a freshly installed Server</b>.</p>\n<p>Ensure that choose the right backup to restore below\nbefore proceeding.</p>\n<p>After the restore completes you must reboot the server.</p>\nBackup will be restored from : "
+
 
 msgid "bac_RESTORE_FAILED"
 msgstr "Przywracanie nie powiodło się! Plik kopii zapasowej był niekompletny."
@@ -470,7 +476,8 @@ msgid "bac_WITH_REMINDER_TIME"
 msgstr "i wczytaj czas przypomnienia o taśmie:"
 
 msgid "bac_WKBACKUPS_RUN_AT"
-msgstr "(en)Regular workstation backups will run at:"
+msgstr "(en)Regular workstation backups will run at: "
+
 
 msgid "bac_WORKSTATION_BACKUP_DEST"
 msgstr "Utwórz kopię zapasową ustawień stacji roboczej"
@@ -482,10 +489,12 @@ msgid "bac_WORKSTN_BACKUPS"
 msgstr "Kopie zapasowe stacji roboczych są"
 
 msgid "bac_WORKSTN_BACKUP_COMPRESSION"
-msgstr "(en)Compression level (0-9) of backup is"
+msgstr "(en)Compression level (0-9) of backup is "
+
 
 msgid "bac_WORKSTN_BACKUP_DAYSINSET"
-msgstr "(en)Number of daily backups contained in each set is"
+msgstr "(en)Number of daily backups contained in each set is "
+
 
 msgid "bac_WORKSTN_BACKUP_DESC"
 msgstr " <p>This panel displays the present workstation backup configuration. You can change it in this panel and the next one.</p>\n\n  <p/> "
@@ -494,7 +503,8 @@ msgid "bac_WORKSTN_BACKUP_ENABLED"
 msgstr "Kopia zapasowa to"
 
 msgid "bac_WORKSTN_BACKUP_HOST"
-msgstr "(en)Backup is made on LAN workstation"
+msgstr "(en)Backup is made on LAN workstation "
+
 
 msgid "bac_WORKSTN_BACKUP_INCONLY_TIMEOUT"
 msgstr "(en)except full backups which are cleanly timed out after 24 hours"
@@ -506,7 +516,8 @@ msgid "bac_WORKSTN_BACKUP_NOT_CONFIGURED"
 msgstr " <p>Presently, workstation backup is not configured. You can set this configuration with this panel and the next one.</p>\n\n  <p/> "
 
 msgid "bac_WORKSTN_BACKUP_SETSNUM"
-msgstr "(en)Number of rotating backup sets is"
+msgstr "(en)Number of rotating backup sets is "
+
 
 msgid "bac_WORKSTN_BACKUP_SETTINGS"
 msgstr "Ustawienia kopii zapasowej stacji roboczej"
@@ -518,7 +529,8 @@ msgid "bac_WORKSTN_BACKUP_TIME"
 msgstr "(en)Workstation backup time of day (hour/min)"
 
 msgid "bac_WORKSTN_BACKUP_TIMEOUT"
-msgstr "(en)Each daily backup session is cleanly timed out after"
+msgstr "(en)Each daily backup session is cleanly timed out after "
+
 
 msgid "bac_WORKSTN_BACKUP_TOD"
 msgstr "Codzienna kopia zapasowa odbywa się o"

@@ -50,7 +50,8 @@ msgid "mai_DESC_MODE"
 msgstr "Начина на получаване на поща може да бъде стандартен (за постоянна връзка с интернет), ETRN (препоръчва се за връзка през телефонна линия) или multi-drop (за връзка по телефонна линия, когато ETRN не се поддържа от Вашия доставчик на интернет). Отбележете, че multi-drop е достъпен само когато сървъра е настроен в режими като самостоятелен сървър и шлюз."
 
 msgid "mai_DESC_PEERPORT"
-msgstr "(en)Usually 25, 587 or 467. If empty will assume 25."
+msgstr "(en)Usually 25, 587 or 465. If empty will assume 25."
+
 
 msgid "mai_DESC_POP_ACCESS_CONTROL"
 msgstr "Можете да управлявате достъпа до POP3 сървъра. Настройката 'Разреши достъпа само от локалната мрежа' позволява достъп до POP3 само от локалната мрежа(и). Настройката POP3S може да бъде използвана за предоставянето на кодиран достъп отвън до POP3 сървъра. Препоръчваме да оставите 'Разреши достъп само от локалната мрежа' докато не възникне конкретна причина да го промените."
@@ -119,13 +120,15 @@ msgid "mai_EVERYHOUR"
 msgstr "Всеки час"
 
 msgid "mai_Enabled_for_local_access_only"
-msgstr "(en) Enabled for local access only"
+msgstr "(en)Enabled for local access only (SSL and clear)"
+
 
 msgid "mai_Enabled_for_local_and_public_access"
 msgstr "(en) Enabled for local and public access"
 
 msgid "mai_Enabled_for_public_SSL_only"
-msgstr "(en) Enabled for public SSL only"
+msgstr "(en)Enabled for local and public (SSL)"
+
 
 msgid "mai_FIL_panel_action_was_successful"
 msgstr "Настройките за филтриране на имейли са запазени успешно"
@@ -355,11 +358,8 @@ msgstr "много ниско"
 msgid "mai_Enabled_for_local_SSL_only"
 msgstr "(en)Enabled for local access only (SSL)"
 
-
 msgid "mai_Enabled_for_public_SSL_and_local_access"
 msgstr "(en)Enabled for public (SSL) and local (SSL and clear)"
 
-
 msgid "mai_data"
 msgstr "(en)mai_data"
-

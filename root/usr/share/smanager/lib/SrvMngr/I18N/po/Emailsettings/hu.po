@@ -50,7 +50,8 @@ msgid "mai_DESC_MODE"
 msgstr "Az e-mail fogadási mód beállítható szabványosra (állandó Internet kapcsolat esetén), ETRN-re (betárcsázós kapcsolatnál), vagy multi-drop-ra (ha betárcsázós a kapcsolat és az ETRN-t nem támogatja a szolgáltató). Ha a szerver egyedülálló szerver és átjáróként van konfigurálva, akkor csak a multi drop mód választható."
 
 msgid "mai_DESC_PEERPORT"
-msgstr "(en)Usually 25, 587 or 467. If empty will assume 25."
+msgstr "(en)Usually 25, 587 or 465. If empty will assume 25."
+
 
 msgid "mai_DESC_POP_ACCESS_CONTROL"
 msgstr "Beállíthatja a POP3 szerver hozzáférését, hogy csak a belső hálózatban adjon hozzáférést. A POP3S beállítás lehetővé teszi a biztonságos külső hozzáférést a POP3 szerverhez. Javasolt az alapbeállítás használata, hacsak nincs szükség a külső hozzáférésre."
@@ -119,13 +120,15 @@ msgid "mai_EVERYHOUR"
 msgstr "Minden órában"
 
 msgid "mai_Enabled_for_local_access_only"
-msgstr "(en) Enabled for local access only"
+msgstr "(en)Enabled for local access only (SSL and clear)"
+
 
 msgid "mai_Enabled_for_local_and_public_access"
 msgstr "(en) Enabled for local and public access"
 
 msgid "mai_Enabled_for_public_SSL_only"
-msgstr "(en) Enabled for public SSL only"
+msgstr "(en)Enabled for local and public (SSL)"
+
 
 msgid "mai_FIL_panel_action_was_successful"
 msgstr "Az e-mail szűrési beállítások sikeresen mentve."
@@ -355,11 +358,8 @@ msgstr "Nagyon kicsi"
 msgid "mai_Enabled_for_local_SSL_only"
 msgstr "(en)Enabled for local access only (SSL)"
 
-
 msgid "mai_Enabled_for_public_SSL_and_local_access"
 msgstr "(en)Enabled for public (SSL) and local (SSL and clear)"
 
-
 msgid "mai_data"
 msgstr "(en)mai_data"
-

@@ -200,7 +200,8 @@ msgid "usr_SYSTEM_PASSWORD_CHANGED"
 msgstr "Süsteemi parool on edukalt muudetud."
 
 msgid "usr_SYSTEM_PASSWORD_DESCRIPTION"
-msgstr "(en) Certain services on this server installation require a username and password (for example this web page for the server manager application). The username is always admin. You can change the system password using the fields below. "
+msgstr "(en)Certain services on this server installation require a username and password (for example this web page for the server manager application). The username is always admin. You can change the system password using the fields below."
+
 
 msgid "usr_SYSTEM_PASSWORD_FORM_TITLE"
 msgstr "(en) Change system password"

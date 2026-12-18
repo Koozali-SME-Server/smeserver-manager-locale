@@ -50,7 +50,8 @@ msgid "mai_DESC_MODE"
 msgstr "Email retrieval mode dapat diset ke standar (untuk sambungan internet yang selalu tersambung), ETRN (direkomendasikan untuk sambungan dialup), atau multi-drop (untuk koneksi dialup jika ETRN tidak didukung oleh ISP anda). Catat bahwa jika server dikonfigurasi sebagai private server dan gateway maka pilihan yang tersedia hanyalah mode multi-drop."
 
 msgid "mai_DESC_PEERPORT"
-msgstr "(en)Usually 25, 587 or 467. If empty will assume 25."
+msgstr "(en)Usually 25, 587 or 465. If empty will assume 25."
+
 
 msgid "mai_DESC_POP_ACCESS_CONTROL"
 msgstr "Anda dapat mengatur akses server POP3. Setting 'Bolehkan akses hanya dari jaringan lokal' membolehkan akses hanya dari jaringan lokal. Setting POP3S dapat digunakan untuk menyediakan akses eksternal ter-enkripsi ke server POP3 anda. Kami rekomendasikan setting ini 'Bolehkan akses hanya dari jaringan lokal' kecuali anda punya alasan lain."
@@ -119,13 +120,15 @@ msgid "mai_EVERYHOUR"
 msgstr "Tiap jam"
 
 msgid "mai_Enabled_for_local_access_only"
-msgstr "(en) Enabled for local access only"
+msgstr "(en)Enabled for local access only (SSL and clear)"
+
 
 msgid "mai_Enabled_for_local_and_public_access"
 msgstr "(en) Enabled for local and public access"
 
 msgid "mai_Enabled_for_public_SSL_only"
-msgstr "(en) Enabled for public SSL only"
+msgstr "(en)Enabled for local and public (SSL)"
+
 
 msgid "mai_FIL_panel_action_was_successful"
 msgstr "Pengaturan pemfilteran email berhasil disimpan"
@@ -355,11 +358,8 @@ msgstr "Sangat rendah"
 msgid "mai_Enabled_for_local_SSL_only"
 msgstr "(en)Enabled for local access only (SSL)"
 
-
 msgid "mai_Enabled_for_public_SSL_and_local_access"
 msgstr "(en)Enabled for public (SSL) and local (SSL and clear)"
 
-
 msgid "mai_data"
 msgstr "(en)mai_data"
-

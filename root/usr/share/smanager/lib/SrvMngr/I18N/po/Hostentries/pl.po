@@ -74,7 +74,8 @@ msgid "hos_HOSTNAME_COMMENT_ERROR"
 msgstr "Error: unexpected characters in the comment of \"%1.%2\". The comment must contain only letters, spaces, numbers, dots, commas, undescores, hyphens and must start with a letter or number."
 
 msgid "hos_HOSTNAME_DESCRIPTION"
-msgstr "(en)The hostname must contain only letters, numbers, and hyphens, and must start with a letter or number."
+msgstr "(en)The hostname must contain only letters, numbers, and hyphens, and must start with a letter or number. "
+
 
 msgid "hos_HOSTNAME_EXISTS_ERROR"
 msgstr "Error: account %1 is an existing %2 hostname."

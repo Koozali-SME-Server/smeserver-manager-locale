@@ -47,10 +47,12 @@ msgid "dat_INITIAL_DESC"
 msgstr "(en)This is where you configure the date and time of this server. You may use an existing network time server or manually set the date and time for your time zone."
 
 msgid "dat_INVALID_HOUR"
-msgstr "(en)Error: invalid hour:"
+msgstr "(en)Error: invalid hour: "
+
 
 msgid "dat_INVALID_MINUTE"
-msgstr "(en)Error: invalid minute:"
+msgstr "(en)Error: invalid minute: "
+
 
 msgid "dat_INVALID_NTP_SERVER"
 msgstr " Invalid NTP server, the server will not try to synchronize from a time server. "

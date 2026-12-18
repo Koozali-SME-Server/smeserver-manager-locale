@@ -47,7 +47,8 @@ msgid "yum_DESC_AVAILABLE_GROUPS"
 msgstr "(en)You can select software groups to install from the list below."
 
 msgid "yum_DESC_AVAILABLE_PACKAGES"
-msgstr "(en)You can also select individual packages to install from the list below."
+msgstr "(en)You can also select individual packages \n to install from the list below. "
+
 
 msgid "yum_DESC_AVAILABLE_UPDATES"
 msgstr "(en)The following updates are available for your system. You should normally install all available updates. If there are updates you do not wish to install, de-select them from the list below."
@@ -74,7 +75,8 @@ msgid "yum_DESC_YUM_DELTARPMPROCESS"
 msgstr "(en)A deltarpm contains the difference between an old and a new version of a rpm, which can save bandwith. The drawback is that update operations consume considerably more CPU cycles"
 
 msgid "yum_DESC_YUM_PACKAGEFUNCTIONS"
-msgstr "(en)The software installer can manage groups of related package or individual packages. By default, only groups of packages are presented. If you wish to manage individual packages, enable this option. This should only be done by experienced administrators."
+msgstr "(en)The software installer can manage groups of \n related package or individual packages. By \n default, only groups of packages are presented.\n If you wish to manage individual packages\\, \n enable this option. This should only be done \n by experienced administrators."
+
 
 msgid "yum_DeltaRpmProcess"
 msgstr "(en) Deltarpmprocess"
@@ -95,7 +97,8 @@ msgid "yum_HEADER_INSTALLED_SOFTWARE"
 msgstr "(en)The following software is installed on this system. You should only remove software from this system if you are aware of the consequences of doing so."
 
 msgid "yum_HEADER_POSTUPGRADE_REQUIRED"
-msgstr "(en)The system needs to be reconfigured after adding or removing software, or applying updates. <p> Please click on the Reconfigure button at the bottom of this page to start the reconfiguration process. <b>An automatic reboot will be initiated as part of this reconfiguration process</b> </p>"
+msgstr "(en) The system needs to be reconfigured\n  after adding or removing software,\n or applying updates. \n<p>\n Please click on the Reconfigure button at the bottom of\n this page to start the reconfiguration process.\n <b>An automatic reboot will be\n  initiated as part of this reconfiguration process</b>\n </p> "
+
 
 msgid "yum_INSTALL_SOFTWARE"
 msgstr "インストール"

@@ -14,7 +14,8 @@ msgid "Printers"
 msgstr "מדפסות"
 
 msgid "prt_ABOUT_TO_REMOVE"
-msgstr "(en)You are about to remove the printer:"
+msgstr "(en)You are about to remove the printer: "
+
 
 msgid "prt_ARE_YOU_SURE"
 msgstr "(en)Are you sure you wish to remove this printer?"
@@ -29,7 +30,8 @@ msgid "prt_CREATE_NETWORK_PRINTER"
 msgstr "צור מדפסת רשת חדשה"
 
 msgid "prt_CREATE_NEW_DESC"
-msgstr "(en)Please choose a unique name for the printer and enter a brief description. The printer name should contain only lower-case letters and numbers, and should start with a lower-case letter. For example \"hplaser\", \"epsonlp\", and \"canonbj\" are valid choices, but \"HP Laser Jet\", \"Canon BubbleJet\", and \"HP JetDirect Printer\" are not. Avoid names and descriptions that contain these terms, \"offline\", \"disabled\", \"down\", \"off\", \"waiting\", \"jam\", \"paper\", \"error\" and \"responding\"."
+msgstr "(en)Please choose a unique name for the printer and enter a brief\ndescription. The printer name should contain only lower-case\nletters and numbers, and should start with a lower-case\nletter. For example \"hplaser\", \"epsonlp\", and\n\"canonbj\" are valid choices, but \"HP Laser Jet\", \n\"Canon BubbleJet\", and\n\"HP JetDirect Printer\" are not.\nAvoid names and descriptions that contain these terms, \n\"offline\", \"disabled\", \"down\", \"off\", \"waiting\", \"jam\",\n\"paper\", \"error\" and \"responding\". "
+
 
 msgid "prt_CREATE_NEW_PRINTER"
 msgstr "צור מדפסת חדשה"
@@ -41,10 +43,12 @@ msgid "prt_DELETED_SUCCESSFULLY"
 msgstr "המדפסת נמחקה בהצלחה:"
 
 msgid "prt_ERR_EXISTS"
-msgstr "(en)Error: An account with the same name exists with type:"
+msgstr "(en)Error: An account with the same name exists with type: "
+
 
 msgid "prt_ERR_INTERNAL_FAILURE"
-msgstr "(en)Error: internal failure while removing printer:"
+msgstr "(en)Error: internal failure while removing printer: "
+
 
 msgid "prt_ERR_INVALID_ADDRESS"
 msgstr "(en)Error: invalid network address. Did not create new printer."

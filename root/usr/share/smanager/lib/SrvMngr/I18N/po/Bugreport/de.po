@@ -68,7 +68,8 @@ msgid "bugr_SME_EXPERIENCE"
 msgstr "Unglücklicherweise gibt es keine Software ohne Fehler, und vermutlich sehen Sie diese Seite, weil Sie gerade ein Problem mit Ihrer SME-Server Installation haben."
 
 msgid "bugr_SME_VERSION"
-msgstr "(en)Koozali SME Server Version"
+msgstr "(en)Koozali SME Server version"
+
 
 msgid "bugr_THANK_YOU"
 msgstr "Vielen Dank für Ihre Unterstützung!"

@@ -101,7 +101,8 @@ msgid "usr_GROUP_MEMBERSHIPS"
 msgstr "Membre des groupes"
 
 msgid "usr_INTERMEDIATE_PASSWORD_DESCRIPTION"
-msgstr "(en)The password must be composed of at least %1 characters with uppercase and lowercase letters and must pass a dictionary check."
+msgstr "(en)The password strength is set to <strong>%2</strong> which means it must be composed of at least %1 characters with uppercase and lowercase letters and must pass a dictionary check."
+
 
 msgid "usr_LABEL_IPSECRW_DOWNLOAD"
 msgstr "Télécharger le certificat numérique du client IPSec."
@@ -143,10 +144,12 @@ msgid "usr_NEW_SYSTEM_PASSWORD_VERIFY"
 msgstr "Nouveau mot de passe système (vérification)"
 
 msgid "usr_NONE_PASSWORD_DESCRIPTION"
-msgstr "(en)The password must be composed of at least %1 characters."
+msgstr "(en)The password strength is set to <strong>%2</strong> which means it must be composed of at least %1 characters."
+
 
 msgid "usr_NORMAL_PASSWORD_DESCRIPTION"
-msgstr "(en)The password must be composed of at least %1 characters with uppercase and lowercase letters."
+msgstr "(en)The password strength is set to <strong>%2</strong> which means it must be composed of at least %1 characters with uppercase and lowercase letters."
+
 
 msgid "usr_NO_SUCH_USER"
 msgstr "ERREUR : le compte utilisateur \"%1\" n'existe pas."
@@ -188,7 +191,8 @@ msgid "usr_STREET_ADDRESS"
 msgstr "Adresse"
 
 msgid "usr_STRONG_PASSWORD_DESCRIPTION"
-msgstr "(en)The password must be composed of at least %1 characters with uppercase and lowercase letters, numbers and special characters and must pass a dictionary check."
+msgstr "(en)The password strength is set to <strong>%2</strong> which means it must be composed of at least %1 characters with uppercase and lowercase letters, numbers and special characters and must pass a dictionary check."
+
 
 msgid "usr_SUCCESSFULLY_DELETED_USER"
 msgstr "(en) Successfully deleted user"

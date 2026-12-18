@@ -50,7 +50,8 @@ msgid "mai_DESC_MODE"
 msgstr "E-post afhentningen kan som 'standard' (til dedikerede Internet forbindelser), 'ETRN' (anbefales for dialup forbindelser), eller 'multi-drop' (anbefales for dialup forbindelser, hvis ETRN ikke understøttes af Internetudbyderen). Bemærk at 'multi-drop' er den eneste mulighed når serveren er sat op som 'privat server og gateway'."
 
 msgid "mai_DESC_PEERPORT"
-msgstr "(en)Usually 25, 587 or 467. If empty will assume 25."
+msgstr "(en)Usually 25, 587 or 465. If empty will assume 25."
+
 
 msgid "mai_DESC_POP_ACCESS_CONTROL"
 msgstr "Du kan styre adgangen til POP3-serveren. Indstillingen 'Tillad privat' tillader kun POP3 adgang fra lokalnet(tene). POP3S tilbyder krypteret ekstern adgang til POP3 serveren. Vi anbefaler indstillingen 'Tillad privat' medmindre du har specifikke grunde til andet."
@@ -119,13 +120,15 @@ msgid "mai_EVERYHOUR"
 msgstr "Hver time"
 
 msgid "mai_Enabled_for_local_access_only"
-msgstr "(en) Enabled for local access only"
+msgstr "(en)Enabled for local access only (SSL and clear)"
+
 
 msgid "mai_Enabled_for_local_and_public_access"
 msgstr "(en) Enabled for local and public access"
 
 msgid "mai_Enabled_for_public_SSL_only"
-msgstr "(en) Enabled for public SSL only"
+msgstr "(en)Enabled for local and public (SSL)"
+
 
 msgid "mai_FIL_panel_action_was_successful"
 msgstr "Indstillinger for e-mailfiltrering blev gemt korrekt"
@@ -355,11 +358,8 @@ msgstr "Meget lavt"
 msgid "mai_Enabled_for_local_SSL_only"
 msgstr "(en)Enabled for local access only (SSL)"
 
-
 msgid "mai_Enabled_for_public_SSL_and_local_access"
 msgstr "(en)Enabled for public (SSL) and local (SSL and clear)"
 
-
 msgid "mai_data"
 msgstr "(en)mai_data"
-

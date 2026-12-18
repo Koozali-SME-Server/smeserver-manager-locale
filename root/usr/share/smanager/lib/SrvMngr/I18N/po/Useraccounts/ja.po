@@ -200,7 +200,8 @@ msgid "usr_SYSTEM_PASSWORD_CHANGED"
 msgstr "(en)The system password has been changed."
 
 msgid "usr_SYSTEM_PASSWORD_DESCRIPTION"
-msgstr "(en) Certain services on this server installation require a username and password (for example this web page for the server manager application). The username is always admin. You can change the system password using the fields below. "
+msgstr "(en)Certain services on this server installation require a username and password (for example this web page for the server manager application). The username is always admin. You can change the system password using the fields below."
+
 
 msgid "usr_SYSTEM_PASSWORD_FORM_TITLE"
 msgstr "(en) Change system password"
@@ -221,10 +222,12 @@ msgid "usr_UNACCEPTABLE_CHARS"
 msgstr "(en)This field must contain only letters, numbers, dots, hypens and underscores and start with a letter"
 
 msgid "usr_USER_CREATED"
-msgstr "(en)Successfully created user account."
+msgstr "(en)Successfully created user account. "
+
 
 msgid "usr_USER_MODIFIED"
-msgstr "(en)Successfully modified user account."
+msgstr "(en)Successfully modified user account. "
+
 
 msgid "usr_VPN_CLIENT_ACCESS"
 msgstr "(en)VPN Client Access"

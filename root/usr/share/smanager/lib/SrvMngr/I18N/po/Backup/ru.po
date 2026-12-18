@@ -32,7 +32,8 @@ msgid "bac_ANOTHER_RESTORE_IN_PROGRESS"
 msgstr "Другое восстановление происходит. Пожалуйста, повторите попытку позже."
 
 msgid "bac_BACKUPS_RUN_AT"
-msgstr "(en)Regular tape backups will run at:"
+msgstr "(en)Regular tape backups will run at: "
+
 
 msgid "bac_BACKUP_CHOICE"
 msgstr "Выбор файлов для отображения"
@@ -41,7 +42,8 @@ msgid "bac_BACKUP_CONFIG_STATUS"
 msgstr "Конфигурация и состояние резервной копии"
 
 msgid "bac_BACKUP_DESC_DAR"
-msgstr "(en)<p>Three ways are provided to back up and restore your server: using a tape drive, using a network share or a local removable disk, or using your local desktop.</p>\n\n  <p>Tape Backup. This method uses a software package called <i>%1</i> to back up your entire hard disk to tape every night. This requires a supported tape drive and a tape that is not write-protected. The backup is performed automatically at the selected time every night (with a reminder automatically e-mailed to the administrator during the day). Currently your hard disk contains <b>%2</b> of data.</p>\n\n  <p>Workstation backup. This method uses a software package called <i>dar</i> to back up your server configuration and data files to a network share or a local removable disk such as a USB disk. You can manage how many rotating sets of backups are kept, and how many incremental backups to have in each set. The backup is performed automatically at the selected time every day. Currently configuration and data files total approximately <b>%3</b> uncompressed. Twice the compressed data size must be available on the backup share.</p>\n\n  <p>Backup to Desktop. This method creates a copy of your server configuration and user data files, and downloads it to your local desktop via your web browser. Currently your configuration and data files total approximately <b>%3</b>. The backup file will be somewhat less than this, depending on how much the data can be compressed. This file can be used to restore the server from the console if you copy it to a local removable disk such as a USB disk.</p>\n\n  <p>All backup methods allow you to restore your configuration and user data files. Workstation backup provides individual file restore. <b>Ideally, full restore should be performed on a freshly installed server</b>.</p>"
+msgstr "(en)<P>Three ways are provided to back up and restore your \nserver: using a tape drive, using a network share or a local \nremovable disk, or using your local desktop.</P>\n<P>Tape Backup. This method uses a software package called <I>%1</I>\nto back up your entire hard disk to tape every night. This requires a\nsupported tape drive and a tape that is not write-protected. The backup\nis performed automatically at the selected time every night (with a\nreminder automatically e-mailed to the administrator during the day).\nCurrently your hard disk contains <b>%2</b> of data.</P>\n<P>Workstation backup. This method uses a software package called <I>dar</I>\nto back up your server configuration and data files to a network share \nor a local removable disk such as a USB disk. \nYou can manage how many rotating sets of backups are kept,\nand how many incremental backups to have in each set. \nThe backup is performed automatically at the selected time every day. Currently \nconfiguration and data files total approximately <b>%3</b> uncompressed.\nTwice the compressed data size must be available on the backup share.</P>\n<P>Backup to Desktop. This method creates a copy of your server \nconfiguration and user data files, and downloads it to your \nlocal desktop via your web browser.\nCurrently your configuration and data files total approximately\n<b>%3</b>. The backup file will be somewhat less than this,\ndepending on how much the data can be compressed. \nThis file can be used to restore the server from the console if you H\ncopy it to a local removable disk such as a USB disk.</P>\n<P>All backup methods allow you to restore your configuration and user\ndata files. Workstation backup provides individual file restore. <b>Ideally, \nfull restore should be performed on a freshly installed server</b>.</P>"
+
 
 msgid "bac_BACKUP_DESKTOP_TOO_BIG"
 msgstr "(en)Your server has too much data for a reliable backup to desktop."
@@ -332,13 +334,15 @@ msgid "bac_RESTORE_CONF_FROM_TAPE"
 msgstr "Восстановление конфигурации сервера из резервной копии на магнитной ленте"
 
 msgid "bac_RESTORE_CONF_FROM_TAPE_DESC"
-msgstr "(en)<p>This process will restore the configuration and user data files from a server tape backup. <b>The restore should be performed on a freshly installed server</b>.</p>\n\n  <p>Ensure that you have loaded the desired backup tape into the tape drive before proceeding.</p>\n\n  <p>After the restore completes you must reboot the server.</p>"
+msgstr "(en)<P>This process will restore the configuration and user data files from a\n server tape backup. <B>The restore should be performed on a freshly installed server</B>.</P>\n <P>Ensure that you have loaded the desired backup tape into the tape drive\n before proceeding.</P>\n <P>After the restore completes you must reboot the server.</P>"
+
 
 msgid "bac_RESTORE_CONF_FROM_WORKSTN"
 msgstr "Восстановить конфигурацию сервера из резервной копии рабочей станции"
 
 msgid "bac_RESTORE_CONF_FROM_WORKSTN_DESC"
-msgstr "(en)<p>This process will restore the configuration and user data files from a Server workstation backup. <b>The restore should be performed on a freshly installed Server</b>.</p>\n\n  <p>Ensure that choose the right backup to restore below before proceeding.</p>\n\n  <p>After the restore completes you must reboot the server.</p>\n\n  Backup will be restored from :"
+msgstr "(en)<p>This process will restore the configuration and user data files from a\nServer workstation backup. <b>The restore\nshould be performed on a freshly installed Server</b>.</p>\n<p>Ensure that choose the right backup to restore below\nbefore proceeding.</p>\n<p>After the restore completes you must reboot the server.</p>\nBackup will be restored from : "
+
 
 msgid "bac_RESTORE_FAILED"
 msgstr "Восстановление не удалось! Файл резервной копии был неполным."
@@ -356,7 +360,8 @@ msgid "bac_RESTORE_IN_PROGRESS"
 msgstr "Идёт восстановление"
 
 msgid "bac_RESTORE_IN_PROGRESS_BEGAN_AT"
-msgstr "(en)A system restore is in progress. It began at:"
+msgstr "(en)A system restore is in progress. It began at: "
+
 
 msgid "bac_RESTORE_IN_PROGRESS_DESC"
 msgstr "(en)After the restore completes you must reboot the server. Your restore is complete when the words \"Restore complete\" appear at the bottom of your screen."
@@ -452,7 +457,8 @@ msgid "bac_VERIFY"
 msgstr "Проверка"
 
 msgid "bac_VERIFY_BACKUP_DESC"
-msgstr "(en)<p>This option will display the names of all files in a previously created desktop backup file. You can use this option to verify the contents of the backup file.</p>"
+msgstr "(en)<p>This option will display the names of all files in a previously created desktop backup file. You can use this option to verify the contents of the backup file.</p> "
+
 
 msgid "bac_VERIFY_COMPLETE"
 msgstr "Проверка завершена"
@@ -470,7 +476,8 @@ msgid "bac_WITH_REMINDER_TIME"
 msgstr "и загрузить время напоминания о загрузке ленты:"
 
 msgid "bac_WKBACKUPS_RUN_AT"
-msgstr "(en)Regular workstation backups will run at:"
+msgstr "(en)Regular workstation backups will run at: "
+
 
 msgid "bac_WORKSTATION_BACKUP_DEST"
 msgstr "Настройки резервной копии рабочей станции"
@@ -485,7 +492,8 @@ msgid "bac_WORKSTN_BACKUP_COMPRESSION"
 msgstr "Уровень сжатия (0-9) резервного копирования"
 
 msgid "bac_WORKSTN_BACKUP_DAYSINSET"
-msgstr "(en)Number of daily backups contained in each set is"
+msgstr "(en)Number of daily backups contained in each set is "
+
 
 msgid "bac_WORKSTN_BACKUP_DESC"
 msgstr " <p>This panel displays the present workstation backup configuration. You can change it in this panel and the next one.</p>\n\n  <p/> "
@@ -506,7 +514,8 @@ msgid "bac_WORKSTN_BACKUP_NOT_CONFIGURED"
 msgstr " <p>Presently, workstation backup is not configured. You can set this configuration with this panel and the next one.</p>\n\n  <p/> "
 
 msgid "bac_WORKSTN_BACKUP_SETSNUM"
-msgstr "(en)Number of rotating backup sets is"
+msgstr "(en)Number of rotating backup sets is "
+
 
 msgid "bac_WORKSTN_BACKUP_SETTINGS"
 msgstr "Настройки резервной копии рабочей станции"
@@ -518,7 +527,8 @@ msgid "bac_WORKSTN_BACKUP_TIME"
 msgstr "(en)Workstation backup time of day (hour/min)"
 
 msgid "bac_WORKSTN_BACKUP_TIMEOUT"
-msgstr "(en)Each daily backup session is cleanly timed out after"
+msgstr "(en)Each daily backup session is cleanly timed out after "
+
 
 msgid "bac_WORKSTN_BACKUP_TOD"
 msgstr "Ежедневное резервное копирование выполняется в"

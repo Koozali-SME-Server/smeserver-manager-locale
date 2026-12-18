@@ -29,7 +29,8 @@ msgid "prt_CREATE_NETWORK_PRINTER"
 msgstr "Doar o singură placă de rețea"
 
 msgid "prt_CREATE_NEW_DESC"
-msgstr "(en)Please choose a unique name for the printer and enter a brief description. The printer name should contain only lower-case letters and numbers, and should start with a lower-case letter. For example \"hplaser\", \"epsonlp\", and \"canonbj\" are valid choices, but \"HP Laser Jet\", \"Canon BubbleJet\", and \"HP JetDirect Printer\" are not. Avoid names and descriptions that contain these terms, \"offline\", \"disabled\", \"down\", \"off\", \"waiting\", \"jam\", \"paper\", \"error\" and \"responding\"."
+msgstr "(en)Please choose a unique name for the printer and enter a brief\ndescription. The printer name should contain only lower-case\nletters and numbers, and should start with a lower-case\nletter. For example \"hplaser\", \"epsonlp\", and\n\"canonbj\" are valid choices, but \"HP Laser Jet\", \n\"Canon BubbleJet\", and\n\"HP JetDirect Printer\" are not.\nAvoid names and descriptions that contain these terms, \n\"offline\", \"disabled\", \"down\", \"off\", \"waiting\", \"jam\",\n\"paper\", \"error\" and \"responding\". "
+
 
 msgid "prt_CREATE_NEW_PRINTER"
 msgstr "Creați pagină de start"
@@ -41,7 +42,8 @@ msgid "prt_DELETED_SUCCESSFULLY"
 msgstr "Imprimanta a fost ștearsă cu succes"
 
 msgid "prt_ERR_EXISTS"
-msgstr "(en)Error: An account with the same name exists with type:"
+msgstr "(en)Error: An account with the same name exists with type: "
+
 
 msgid "prt_ERR_INTERNAL_FAILURE"
 msgstr "Eroare: reamintire minute nevalid:"

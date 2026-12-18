@@ -14,7 +14,8 @@ msgid "Local networks"
 msgstr "本機網路"
 
 msgid "ln_ADD_DESC"
-msgstr "(en)Each parameter must be in the form #.#.#.# (each # is a number from 0 to 255). The server software will zero out the ending (host identifier) part of the network address according to the subnet mask, to ensure that the network address is valid.  \"Router\" should be the IP address of the router on your local network via which the additional network is reached."
+msgstr "(en)Each parameter must be in the form #.#.#.# (each # is a number  from 0 to 255). The server software will zero out the ending (host  identifier) part of the network address according to the subnet  mask, to ensure that the network address is valid.   \"Router\" should be the IP address of the router on your local  network via which the additional network is reached."
+
 
 msgid "ln_ADD_TITLE"
 msgstr "新增本地網路"
@@ -65,7 +66,8 @@ msgid "ln_REMOVE_DESC"
 msgstr "(en)You are about to remove the following local network."
 
 msgid "ln_REMOVE_HOSTS_DESC"
-msgstr "(en)Local hosts configured on the network you are about to remove have been detected. By default, they will also be removed. Uncheck this box if, for some reason, you do not wish this to happen. Note that they will not be treated as local, and may not even be reachable, after this network is removed."
+msgstr "(en)Local hosts configured on the network you are about to remove have  been detected. By default, they will also be removed. Uncheck this  box if, for some reason, you do not wish this to happen. Note that  they will not be treated as local, and may not even be reachable,  after this network is removed. "
+
 
 msgid "ln_REMOVE_HOSTS_LABEL"
 msgstr "移除網路上的主機"
@@ -77,7 +79,8 @@ msgid "ln_SUBNET_MASK"
 msgstr "子網路遮罩"
 
 msgid "ln_SUCCESS_NETWORK_RANGE"
-msgstr "(en)Successfully added network %1/%2 via router %3. Your server will grant local access privileges to %4 IP addresses in the range %5 to %6."
+msgstr "(en)Successfully added network %1/%2 via router %3. Your server will grant local access  privileges to %4 IP addresses in the range  %5 to %6. "
+
 
 msgid "ln_SUCCESS_NONSTANDARD_RANGE"
 msgstr "  Successfully added network %1/%2 via router %3. \n\n  <p> Your server will grant local access privileges to %1 IP addresses in the range %2 to %3. </p>\n\n  <p> Warning: the ProFTPd FTP server cannot handle this nonstandard subnet mask. The simpler specification <b>%1</b> will be used instead. </p>\n\n  "

@@ -50,7 +50,8 @@ msgid "mai_DESC_MODE"
 msgstr "E-posta alma modu standart olarak ayarlanabilir (kiralık hatlı internet bağlantıları için), ETRN (çevirmeli bağlantılar için önerilir), veya multi-drop (çevirmeli bağlantılarda sevis sağlayıcı ETRN desteklemiyorsa kullanılabilir). multi-drop modu sadece sunucunuz özel sunucu ve ağ geçidi modunda yapılandırılmış olduğunda kullanılabili."
 
 msgid "mai_DESC_PEERPORT"
-msgstr "(en)Usually 25, 587 or 467. If empty will assume 25."
+msgstr "(en)Usually 25, 587 or 465. If empty will assume 25."
+
 
 msgid "mai_DESC_POP_ACCESS_CONTROL"
 msgstr "POP3 sunucu erişimini kontrol edebilirsiniz. 'Sadece yerel ağdan erişime izin ver' seçildiğinde sadece bağlı bulunduğunuz ağdaki bilgisayarlardan bağlantıları kabul eder. POP3S ayarları, POP3 sunucunuza şifrelenmiş harici erişim sağlar. Zorunlu olmadıkça 'Sadece yerel ağdan erişime izin ver' seçmenizi öneririz."
@@ -119,13 +120,15 @@ msgid "mai_EVERYHOUR"
 msgstr "Her saat"
 
 msgid "mai_Enabled_for_local_access_only"
-msgstr "(en) Enabled for local access only"
+msgstr "(en)Enabled for local access only (SSL and clear)"
+
 
 msgid "mai_Enabled_for_local_and_public_access"
 msgstr "(en) Enabled for local and public access"
 
 msgid "mai_Enabled_for_public_SSL_only"
-msgstr "(en) Enabled for public SSL only"
+msgstr "(en)Enabled for local and public (SSL)"
+
 
 msgid "mai_FIL_panel_action_was_successful"
 msgstr "E-posta filtreleme ayarları başarıyla kaydedildi"
@@ -355,11 +358,8 @@ msgstr "Çok düşük"
 msgid "mai_Enabled_for_local_SSL_only"
 msgstr "(en)Enabled for local access only (SSL)"
 
-
 msgid "mai_Enabled_for_public_SSL_and_local_access"
 msgstr "(en)Enabled for public (SSL) and local (SSL and clear)"
 
-
 msgid "mai_data"
 msgstr "(en)mai_data"
-

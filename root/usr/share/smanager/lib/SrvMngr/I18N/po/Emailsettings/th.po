@@ -50,7 +50,8 @@ msgid "mai_DESC_MODE"
 msgstr "โหมดการรับอีเมล์สามารถตัวเป็น แบบมาตรฐาน (สำหับการเชื่อมต่ออินเตอร์เน็ตแบบถาวร) หรือ ETRN (แนะนำให้ใช้สำหรับการเชื่อมต่อแบบไดอัลอัพ) หรือ multi-drop (สำหรับการเชื่อมต่อแบบไดอัลอัพกรณีที่ผู้ให้บริการอินเตอร์เน็ตของคุณไม่รองรับ) หมายเหตุ จะมีเพียงโหมด multi-drop ให้เลือกเท่านั้นเมื่อเซิร์ฟเวอร์ของคุณถูกตั้งให้ทำงานในโหมด private server และโหมด gateway"
 
 msgid "mai_DESC_PEERPORT"
-msgstr "(en)Usually 25, 587 or 467. If empty will assume 25."
+msgstr "(en)Usually 25, 587 or 465. If empty will assume 25."
+
 
 msgid "mai_DESC_POP_ACCESS_CONTROL"
 msgstr "คุณสามารถควบคุมการเข้าถึงบริการของเซิร์เวอร์ POP3 ได้ การตั้งค่า 'Allow access only from local networks' จะเป็นการอนุญาตให้ใช้บริการนี้ได้เฉพาะจากภายในเครือข่ายท้องถิ่นของคุณเท่านั้น การให้บริการนี้สามารถที่จะตั้งให้สามารถใช้บริการจากภายนอกโดยผ่านการเชื่อมต่อแบบเข้ารหัสข้อมูลได้ด้วย เราแนะนำให้คุณปล่อยการตั้งค่านี้ให้เป็นแบบ 'Allow access only from local networks' เอาไว้หากไม่มีความประสงค์อย่างอื่น"
@@ -119,13 +120,15 @@ msgid "mai_EVERYHOUR"
 msgstr "ทุกๆ ชั่วโมง"
 
 msgid "mai_Enabled_for_local_access_only"
-msgstr "(en) Enabled for local access only"
+msgstr "(en)Enabled for local access only (SSL and clear)"
+
 
 msgid "mai_Enabled_for_local_and_public_access"
 msgstr "(en) Enabled for local and public access"
 
 msgid "mai_Enabled_for_public_SSL_only"
-msgstr "(en) Enabled for public SSL only"
+msgstr "(en)Enabled for local and public (SSL)"
+
 
 msgid "mai_FIL_panel_action_was_successful"
 msgstr "บันทึกการตั้งค่าการกรองอีเมลเรียบร้อยแล้ว"
@@ -355,11 +358,8 @@ msgstr "ต่ำมาก"
 msgid "mai_Enabled_for_local_SSL_only"
 msgstr "(en)Enabled for local access only (SSL)"
 
-
 msgid "mai_Enabled_for_public_SSL_and_local_access"
 msgstr "(en)Enabled for public (SSL) and local (SSL and clear)"
 
-
 msgid "mai_data"
 msgstr "(en)mai_data"
-

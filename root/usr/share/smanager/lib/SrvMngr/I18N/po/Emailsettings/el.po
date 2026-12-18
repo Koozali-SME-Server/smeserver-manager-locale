@@ -50,7 +50,8 @@ msgid "mai_DESC_MODE"
 msgstr "Η κατάσταση λειτουργίας συλλογής ηλεκτρονικής αλληλογραφίας μπορεί να ρυθμισθεί σαν standard (για μόνιμη σύνδεση στο Internet), ETRN (συνιστάται για συνδέσεις dialup), ή multi-drop (για συνδέσεις dialup αν το ETRN δεν υποστηρίζεται από τον πάροχο διαδικτύου σας). Σημειώστε ότι η κατάσταση λειτουργίας multi-drop είναι η μοναδική διαθέσιμη επιλογή όταν ο διακομιστής είναι ρυθμισμένος για λειτουργία σαν ιδιωτικού διακομιστή (private server) και πύλης (gateway)."
 
 msgid "mai_DESC_PEERPORT"
-msgstr "(en)Usually 25, 587 or 467. If empty will assume 25."
+msgstr "(en)Usually 25, 587 or 465. If empty will assume 25."
+
 
 msgid "mai_DESC_POP_ACCESS_CONTROL"
 msgstr "Μπορείτε να ελέγξετε την πρόσβαση στο διακομιστή POP3. Η επιλογή 'Επιτρέπεται η ιδιωτική πρόσβαση δηλαδή μόνον από τοπικά δίκτυα' επιτρέπει πρόσβαση στον POP3 μόνο από το τοπικό σας δίκτυο(α). Η ρύθμιση POP3S μπορεί να χρησιμοποιηθεί για την παροχή κρυπτογραφημένης εξωτερικής πρόσβασης στο διακομιστή POP3. Συνιστάται να αφεθεί η ρύθμιση της παραμέτρου αυτής στο 'Επιτρέπεται η πρόσβαση μόνον από τοπικά δίκτυα', εκτός εάν υπάρχει συγκεκριμένος λόγος για το αντίθετο."
@@ -119,13 +120,15 @@ msgid "mai_EVERYHOUR"
 msgstr "Κάθε ώρα"
 
 msgid "mai_Enabled_for_local_access_only"
-msgstr "(en) Enabled for local access only"
+msgstr "(en)Enabled for local access only (SSL and clear)"
+
 
 msgid "mai_Enabled_for_local_and_public_access"
 msgstr "(en) Enabled for local and public access"
 
 msgid "mai_Enabled_for_public_SSL_only"
-msgstr "(en) Enabled for public SSL only"
+msgstr "(en)Enabled for local and public (SSL)"
+
 
 msgid "mai_FIL_panel_action_was_successful"
 msgstr "Οι ρυθμίσεις φιλτραρίσματος email αποθηκεύτηκαν με επιτυχία"
@@ -355,11 +358,8 @@ msgstr "Πολύ χαμηλή"
 msgid "mai_Enabled_for_local_SSL_only"
 msgstr "(en)Enabled for local access only (SSL)"
 
-
 msgid "mai_Enabled_for_public_SSL_and_local_access"
 msgstr "(en)Enabled for public (SSL) and local (SSL and clear)"
 
-
 msgid "mai_data"
 msgstr "(en)mai_data"
-

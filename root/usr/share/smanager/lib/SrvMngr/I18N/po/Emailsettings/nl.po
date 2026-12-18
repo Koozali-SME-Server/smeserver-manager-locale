@@ -50,7 +50,8 @@ msgid "mai_DESC_MODE"
 msgstr "De e-mail verkrijg modus kan worden ingesteld op standaard (voor toegekende Internet verbindingen), ETRN (aanbevolen voor inbel verbindingen), of multi-drop (voor inbel verbindingen wanneer ETRN niet ondersteund wordt door uw Internet provider). NB: multi-drop modus is de enige optie die beschikbaar is als de server ingesteld is op privé server en gateway modus."
 
 msgid "mai_DESC_PEERPORT"
-msgstr "(en)Usually 25, 587 or 467. If empty will assume 25."
+msgstr "(en)Usually 25, 587 or 465. If empty will assume 25."
+
 
 msgid "mai_DESC_POP_ACCESS_CONTROL"
 msgstr "U kunt de POP3 toegang beheren. De instelling 'Alleen toegang van lokaal netwerk toestaan' geeft alleen toegang vanaf lokale netwerk(en) tot POP3. De POP3S instelling kan worden gebruikt om versleutelde toegang te geven van buitenaf op uw POP3 server. We raden aan om de instelling 'Alleen toegang van lokaal netwerk toestaan' te gebruiken tenzij u bijzondere redenen hebt om dit aan te passen."
@@ -119,13 +120,15 @@ msgid "mai_EVERYHOUR"
 msgstr "Elk uur"
 
 msgid "mai_Enabled_for_local_access_only"
-msgstr "(en) Enabled for local access only"
+msgstr "(en)Enabled for local access only (SSL and clear)"
+
 
 msgid "mai_Enabled_for_local_and_public_access"
 msgstr "(en) Enabled for local and public access"
 
 msgid "mai_Enabled_for_public_SSL_only"
-msgstr "(en) Enabled for public SSL only"
+msgstr "(en)Enabled for local and public (SSL)"
+
 
 msgid "mai_FIL_panel_action_was_successful"
 msgstr "E-mailfilterinstellingen zijn succesvol opgeslagen"
@@ -357,11 +360,8 @@ msgstr "Erg laag"
 msgid "mai_Enabled_for_local_SSL_only"
 msgstr "(en)Enabled for local access only (SSL)"
 
-
 msgid "mai_Enabled_for_public_SSL_and_local_access"
 msgstr "(en)Enabled for public (SSL) and local (SSL and clear)"
 
-
 msgid "mai_data"
 msgstr "(en)mai_data"
-

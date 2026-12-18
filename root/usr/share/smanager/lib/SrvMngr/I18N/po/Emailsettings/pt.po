@@ -50,7 +50,8 @@ msgid "mai_DESC_MODE"
 msgstr "O modo de recuperação de e-mail pode ser configurado para padrão (para conexões dedicadas com a Internet), ETRN (recomendado para conexões discadas) ou multi-drop (para conecções discadas se ETRN não for suportado por seu provedor de Internet). Note que o modo multi-drop é a única opção disponível quando o servidor está configurado como servidor privado e modo gateway."
 
 msgid "mai_DESC_PEERPORT"
-msgstr "(en)Usually 25, 587 or 467. If empty will assume 25."
+msgstr "(en)Usually 25, 587 or 465. If empty will assume 25."
+
 
 msgid "mai_DESC_POP_ACCESS_CONTROL"
 msgstr "Você pode controlar o acesso do servidor POP3. A configuração 'Permite privado' permite acesso POP3 somente da rede(s) local(is). A configuração POP3S pode ser usada para prover um acesso externo encriptado ao seu servidor POP3. Nós recomendamos deixar essa configuração como 'Permite privado' a não ser que tenha uma razão específica para fazer de outra maneira."
@@ -119,13 +120,15 @@ msgid "mai_EVERYHOUR"
 msgstr "Cada hora"
 
 msgid "mai_Enabled_for_local_access_only"
-msgstr "(en) Enabled for local access only"
+msgstr "(en)Enabled for local access only (SSL and clear)"
+
 
 msgid "mai_Enabled_for_local_and_public_access"
 msgstr "(en) Enabled for local and public access"
 
 msgid "mai_Enabled_for_public_SSL_only"
-msgstr "(en) Enabled for public SSL only"
+msgstr "(en)Enabled for local and public (SSL)"
+
 
 msgid "mai_FIL_panel_action_was_successful"
 msgstr "Configurações de filtragem de e-mail salvas com sucesso"
@@ -357,11 +360,8 @@ msgstr "Muito baixo"
 msgid "mai_Enabled_for_local_SSL_only"
 msgstr "(en)Enabled for local access only (SSL)"
 
-
 msgid "mai_Enabled_for_public_SSL_and_local_access"
 msgstr "(en)Enabled for public (SSL) and local (SSL and clear)"
 
-
 msgid "mai_data"
 msgstr "(en)mai_data"
-
