@@ -399,7 +399,7 @@ msgid "Your Settings"
 msgstr "Вашите настройки"
 
 msgid "acs_ADMIN"
-msgstr "(en) Please login"
+msgstr "Моля, влезте"
 
 msgid "cancel"
 msgstr "Отмяна"
