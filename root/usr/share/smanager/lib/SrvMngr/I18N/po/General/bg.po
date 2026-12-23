@@ -360,7 +360,7 @@ msgid "Security"
 msgstr "Сигурност"
 
 msgid "THEME"
-msgstr "(en) Theme"
+msgstr "Тема"
 
 msgid "THURSDAY"
 msgstr "Четвъртък"
