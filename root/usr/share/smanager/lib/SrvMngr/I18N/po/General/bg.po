@@ -418,8 +418,8 @@ msgstr "здравей"
 
 msgid "info_dev_mode_and_public"
 msgstr ""
-"(en)Warning: Development or debug mode enabled AND public access is offered "
-"!"
+"Внимание: активиран режим за разработване или отстраняване на грешки И се "
+"предлага публичен достъп!"
 
 msgid "info_not_changed_password"
 msgstr ""
