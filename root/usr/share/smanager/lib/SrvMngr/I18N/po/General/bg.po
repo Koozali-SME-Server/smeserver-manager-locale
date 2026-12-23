@@ -114,7 +114,7 @@ msgid "Date"
 msgstr "Дата"
 
 msgid "E-Mail"
-msgstr "(en) E-Mail"
+msgstr "Е- поща"
 
 msgid "ENABLED"
 msgstr "Разрешен"
