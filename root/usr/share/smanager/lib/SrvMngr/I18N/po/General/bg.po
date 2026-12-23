@@ -422,7 +422,9 @@ msgstr ""
 "!"
 
 msgid "info_not_changed_password"
-msgstr "(en)Warning: you have not yet changed the default system password."
+msgstr ""
+"Предупреждение: все още не сте променили паролата на системата по "
+"подразбиране."
 
 msgid "info_reconfigure_required"
 msgstr ""
