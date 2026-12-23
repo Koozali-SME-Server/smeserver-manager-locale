@@ -303,7 +303,7 @@ msgstr ""
 " groups), or a short extension (2-5 digits)."
 
 msgid "Please_Wait"
-msgstr "(en)Please Wait..."
+msgstr "Моля те, почакай..."
 
 msgid "RECONFIGURE"
 msgstr "Преконфигурация"
