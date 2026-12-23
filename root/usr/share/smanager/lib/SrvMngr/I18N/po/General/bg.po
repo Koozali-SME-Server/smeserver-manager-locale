@@ -369,7 +369,7 @@ msgid "TUESDAY"
 msgstr "Вторник"
 
 msgid "Time"
-msgstr "(en) Time"
+msgstr "Време"
 
 msgid "USER_INVALID"
 msgstr "Невалиден потребител"
