@@ -2,7 +2,7 @@ Summary: SME Server Manager localisation module (manager 2)
 %define name smeserver-manager-locale
 Name: %{name}
 %define version 11.0.0
-%define release 32
+%define release 33
 %define package_locales en bg da de el es et fr he hu id it ja nb nl pl pt pt_BR ro ru sl sv th tr zh_CN zh_TW
 Version: %{version}
 Release: %{release}%{?dist}
@@ -48,6 +48,9 @@ All supported languages are installed by this single package - there
 are no more per-language sub-packages.
 
 %changelog
+* Tue Dec 29 2026 Brian Read <brianr@koozali.org> 11.0.0-33.sme
+- Update all en strings for grammer and spelling etc [SME: 13935]
+
 * Fri Dec 18 2026 Brian Read <brianr@koozali.org> 11.0.0-32.sme
 - Update all stale untranslated strings (where they do not match the en strings) [SME: 13921]
 
