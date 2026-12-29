@@ -49,7 +49,7 @@ are no more per-language sub-packages.
 
 %changelog
 * Tue Dec 29 2026 Brian Read <brianr@koozali.org> 11.0.0-33.sme
-- Update all en strings for grammer and spelling etc [SME: 13935]
+- Update all en strings for grammar and spelling etc [SME: 13935]
 
 * Fri Dec 18 2026 Brian Read <brianr@koozali.org> 11.0.0-32.sme
 - Update all stale untranslated strings (where they do not match the en strings) [SME: 13921]
