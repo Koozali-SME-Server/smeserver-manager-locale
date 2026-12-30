@@ -114,7 +114,7 @@ msgid "Date"
 msgstr "Dato"
 
 msgid "E-Mail"
-msgstr "(en) E-Mail"
+msgstr "E- mail"
 
 msgid "ENABLED"
 msgstr "Aktiveret"
@@ -301,7 +301,7 @@ msgstr ""
 " groups), or a short extension (2-5 digits)."
 
 msgid "Please_Wait"
-msgstr "(en) Please Wait..."
+msgstr "Vent venligst..."
 
 msgid "RECONFIGURE"
 msgstr "Omkonfigurer"
